@@ -1,0 +1,13 @@
+config,n_steps,rmse
+sobol_sequential,8,0.0060478533541
+sobol_bridge,8,0.00316787486727
+sobol_sequential,16,0.00661549073078
+sobol_bridge,16,0.00309713351751
+sobol_sequential,32,0.0126879978231
+sobol_bridge,32,0.0030831471646
+sobol_sequential,64,0.0144756692861
+sobol_bridge,64,0.00299920531167
+sobol_sequential,128,0.0141368260016
+sobol_bridge,128,0.00301124536345
+sobol_sequential,256,0.0122019898441
+sobol_bridge,256,0.00301544287585

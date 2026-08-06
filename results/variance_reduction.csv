@@ -1,0 +1,5 @@
+payoff,config,n_paths,price,std_error,wall_clock_s,efficiency_ratio
+arithmetic_asian,plain,1048576,8.08557579,0.01196278872,1.7302359,1
+arithmetic_asian,antithetic,1048576,8.073405158,0.008974441442,0.956649,3.213680561
+arithmetic_asian,control_variate,1048576,8.072384298,0.0005053493252,2.1230726,456.6904797
+arithmetic_asian,antithetic+control_variate,1048576,8.072630397,0.0005119529234,1.2182227,775.5029276
